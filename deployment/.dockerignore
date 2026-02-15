@@ -1,0 +1,28 @@
+# Frontend .dockerignore
+node_modules
+dist
+.env
+.env.*
+
+# IDEs
+.idea
+.vscode
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Git
+.git
+.gitignore
+
+# Backend
+backend/
+
+# Documentation
+README.md
+*.md
